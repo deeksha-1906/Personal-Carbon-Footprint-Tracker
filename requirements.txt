@@ -1,0 +1,9 @@
+flask
+flask_sqlalchemy
+sqlalchemy
+numpy
+pandas
+scikit-learn
+matplotlib
+email-validator
+werkzeug
